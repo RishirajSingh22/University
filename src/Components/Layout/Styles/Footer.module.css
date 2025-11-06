@@ -1,0 +1,273 @@
+.footerSection {
+    background-position: bottom;
+    background-size: 100% 100%;
+    height: 100%;
+    color: #fff;
+    background-color: #004583;
+    overflow-x: hidden;
+}
+
+.logodiv {
+    background-color: #fff;
+    color: #004583;
+    border-radius: 5px;
+    width: 200px;
+}
+
+.logo {
+    height: 180px;
+    width: 200px;
+    align-items: center;
+    color: #fff;
+}
+
+.ContactHeading {
+    font-weight: 600;
+}
+
+.email a {
+    list-style: none;
+    text-decoration: none;
+    color: #fff;
+}
+
+.companyDesciption {
+    padding-top: 20px;
+    color: #fff;
+}
+
+.socialIcons {
+    padding-top: 10px;
+    display: flex;
+    gap: 20px;
+}
+
+.socialIcons a {
+    background-color: #fff;
+    color: #004583;
+    font-size: 20px;
+    border: 2px solid #004583;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+}
+
+.icon {
+    font-size: 1.5rem; /* or any size */
+    margin-right: 0.5rem;
+    vertical-align: middle;
+  }
+  .mobileIcon{
+    font-size: 26px !important;
+  }
+  .footContent{
+    /* width: auto; */
+    margin-left: 64px;
+    max-width: min-content;
+  }
+
+.socialIcons a:hover {
+    background-color: #004583;
+    color: #fff;
+    border: 2px solid #fff;
+    transform: scale(1.1);
+    transition: all 0.3s ease; 
+  }
+  
+.footerHeading {
+    font-size: 20px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.navLiks {
+    list-style: none;
+}
+
+.navLiks li {
+    padding: 5px 0px;
+
+}
+
+.navLiks li a {
+    text-decoration: none;
+    color: #fff;
+    transition: ease-in-out;
+}
+
+.navLiks li a svg {
+    margin-right: 5px;
+    font-size: 25px;
+    font-weight: 900;
+    size: 20px;
+    
+}
+
+.navLiks li a:hover svg {
+    display: inline;
+    color: #06A3DA;
+
+}
+
+.contactDetails {
+    list-style: none;
+    /* margin-top: 30px !important;  */
+}
+
+.contactDetails li {
+    margin-bottom: 15px;
+
+}
+
+.contactDetails li a {
+    text-decoration: none;
+    color: #fff;
+    display: flex;
+    align-items: start;
+    gap: 7px;
+}
+
+.contactDetails li a svg {
+    font-size: 40px;
+    color: #fff;
+
+}
+
+.contactDetails li a  :hover {
+    color: #06A3DA;
+}
+
+
+.talkProject {
+    margin-top: 30px;
+
+}
+
+.tellUsbtn {
+    width: 100%;
+    background-color: #06A3DA;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 5px;
+}
+
+.tellUsbtn:hover {
+    background-color: #fff;
+    color: #06A3DA;
+    border: 2px solid #06A3DA;
+}
+
+
+
+
+
+.footerHeading {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 15px;
+}
+
+.footerHeading::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #0b253b, #4a90e2);
+    transform: translateX(-50%);
+    animation: underlineExpand 3s infinite ease-in-out;
+}
+
+@keyframes underlineExpand {
+    0% {
+        width: 0%;
+        background: linear-gradient(90deg, #0b253b, #4a90e2);
+    }
+
+    50% {
+        width: 100%;
+        background: linear-gradient(90deg, #4a90e2, #0b253b);
+    }
+
+    100% {
+        width: 0%;
+        background: linear-gradient(90deg, #0b253b, #4a90e2);
+    }
+}
+@media (max-width: 768px) {
+    .footerSection {
+      padding: 20px 10px;
+    }
+  
+    .logodiv {
+      margin: 0 auto;
+      width: 150px;
+    }
+  
+    .logo {
+      height: 120px;
+      width: 150px;
+    }
+  
+    .socialIcons {
+      justify-content: start;
+      padding-bottom: 20px;
+    }
+  
+    .footContent {
+      margin-left: 0;
+      max-width: 100%;
+    }
+  
+    .contactDetails li a {
+      font-size: 14px;
+      gap: 8px;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    .contactDetails li a svg {
+      font-size: 24px;
+    }
+  
+    .navLiks li a svg {
+      font-size: 18px;
+    }
+  
+    .footerHeading::after {
+      bottom: -5px;
+    }
+  
+    .footerHeading {
+      font-size: 18px;
+      text-align: center;
+      padding-bottom: 10px;
+    }
+  
+    .navLiks {
+      padding-left: 0;
+    }
+  
+   
+  
+    .container .row {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .col-md-4, .col-md-3, .col-md-2 {
+      width: 100%;
+      padding: 15px 0;
+    }
+  
+    .text-center p {
+      width: 90% !important;
+    }
+  }
+  

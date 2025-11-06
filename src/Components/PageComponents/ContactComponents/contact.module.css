@@ -1,0 +1,330 @@
+.contactSection{
+    background-color: #EAF0F5;
+    font-family: "Jost", serif;
+    font-weight: 600;
+    /* padding-top: 120px; */
+}
+.ContactFormBox{
+    background-color: #fff;
+    margin-top: 50px;
+    margin-bottom: 60px;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+.contactFormInput{
+    background-color: #EAF0F5;
+    padding: 17px;
+    border-radius: 20px;
+    margin-top: 7px;
+}
+.ContacticonBox{
+    background-color: #fff !important;
+    height: 70px;
+    width: 70px;
+    text-align: center;
+    border-radius: 50%;
+    padding-top: 5px;
+    font-size: 35px !important;
+    color:#004583;
+}
+.contatcCardContent h4{
+    font-size: 22px;
+    padding-top: 5px;
+    font-weight: 600;
+}
+.contatcCardContent p {
+    font-size: 15px;
+    color: rgb(82, 81, 81);
+}
+.contactContentBox{
+    margin-top: 50px;
+}
+.contactTextHeadingText h3{
+    color: #004583;
+    font-size: 18px;
+    padding-left: 15px;
+    margin-top: 25px;
+}
+.contactTextHeadingText p {
+    font-size: 35px;
+    color: rgb(88, 88, 88);
+    padding-left: 15px;
+
+}
+.ContactMap{
+    border-radius: 30px;
+}
+@media(max-width:990px){
+    .contacitIcon2Row{
+        margin-top: 10px !important;
+        margin-left: 10px;
+    }
+    .contatcCardContent{
+        margin-top: 10px;
+    }
+    .ContacticonBox{
+        margin-top: 10px;
+        margin-right: 10px;
+    }
+    .contactTextHeadingText h3{
+        font-size: 15px;
+        padding-left: 0px;
+        margin-top: 25px;
+    }
+    .contactTextHeadingText p {
+        font-size: 20px;
+        padding-left: 0px;
+    
+    }
+    .ContactBoxMobile{
+        padding: 0px !important;
+    }
+    .contactSection{
+        padding-top: 40px;
+    }
+}
+/* .pageHeading {
+    background-image: url("https://i.ibb.co/cXwx0c05/pexels-expect-best-79873-323780.jpg");
+    background-size: 100% 100%;
+    width: 100%;
+    height: 400px;
+    position: relative;
+    font-family: "Jost", serif;
+  }
+  .pageHeading::before {
+    content: "";
+    background-color: black;
+    width: 100%;
+    height: 400px;
+    opacity: 0.7;
+    position: absolute;
+  }
+  .pageHeadingContent {
+    color: #fff;
+    padding-top: 40px;
+    position: absolute;
+  }
+  .pageHeadingContent h2 {
+    font-size: 50px;
+  }
+  .pageHeadingContent p {
+    font-size: 17px;
+    font-weight: 600;
+  } */
+  .pageHeading {
+    background-image: url("https://i.ibb.co/cXwx0c05/pexels-expect-best-79873-323780.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 400px;
+    position: relative;
+    font-family: "Jost", serif;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+
+  }
+  
+  .pageHeading::before {
+    content: "";
+    background-color: rgba(0, 0, 0, 0.6);
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+  }
+  
+  .pageHeadingContent {
+    position: relative;
+    z-index: 2;
+    /* text-align: center; */
+    padding: 1rem;
+    color: #fff;
+    margin-top: 90px;
+  }
+  
+  .facilityHeading {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .breadcrumbText {
+    font-size: 1rem;
+    font-weight: 600;
+  }
+  
+  /* Responsive styles */
+  @media (max-width: 768px) {
+    .facilityHeading {
+      font-size: 2rem;
+    }
+  
+    .pageHeading {
+      height: 300px;
+    }
+    .contatcCardContent p{
+        max-width: 133px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .facilityHeading {
+      font-size: 1.5rem;
+    }
+  
+    .breadcrumbText {
+      font-size: 0.9rem;
+    }
+  
+    .pageHeading {
+      height: 250px;
+      padding: 1rem;
+    }
+    .pageHeadingContent{
+        margin-top: 0px;
+    }
+  
+  }
+  
+
+.ContactFormSendBtn{
+    background-color: #004583;
+    margin-top: 20px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 20px;
+    font-size: 20px;
+    color: #fff;
+    font-weight: 500;
+    border: 0px;
+
+}
+.ContactFormSendBtn:hover{
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    background-color: #fff;
+    color: rgb(1, 1, 100);
+}
+
+/* Default styles remain the same up here... */
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+    .ContactBoxMobile {
+      padding: 0px !important;
+    }
+  
+    .contactContentBox,
+    .ContactFormBox {
+      margin-top: 30px;
+    }
+  
+    .contacitIcon2Row {
+      margin-top: 20px;
+    }
+  
+    .ContacticonBox {
+      height: 60px;
+      width: 60px;
+      font-size: 28px !important;
+    }
+  
+    .contatcCardContent h4 {
+      font-size: 18px;
+    }
+  
+    .contatcCardContent p {
+      font-size: 14px;
+    }
+  
+    .contactTextHeadingText h3 {
+      font-size: 16px;
+    }
+  
+    .contactTextHeadingText p {
+      font-size: 26px;
+    }
+  
+    .ContactFormSendBtn {
+      font-size: 16px;
+      padding: 10px 20px;
+    }
+  
+    .contactFormInput {
+      padding: 14px;
+      border-radius: 15px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .iconSettle{
+        display: flex;
+        align-items: center;
+    }
+    .contactContentBox,
+    .ContactFormBox {
+      margin-top: 20px;
+    }
+  
+    .contatcCardContent h4 {
+      font-size: 17px;
+    }
+  
+    .contatcCardContent p {
+      font-size: 13px;
+    }
+  
+    .contactTextHeadingText p {
+      font-size: 22px;
+    }
+  
+    .ContactFormSendBtn {
+      font-size: 15px;
+    }
+  
+    .ContacticonBox {
+      height: 50px;
+      width: 50px;
+      font-size: 24px !important;
+    }
+  
+    .contactFormInput {
+      padding: 12px;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .row > [class*="col-"] {
+      width: 100%;
+      flex: 0 0 100%;
+      max-width: 100%;
+    }
+  
+    .contactTextHeadingText {
+      text-align: center;
+    }
+  
+    .contactTextHeadingText p {
+      font-size: 20px;
+    }
+  
+    .contacitIcon2Row {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+  
+    .ContacticonBox {
+      margin: 0 auto 10px;
+    }
+  
+    .ContactFormBox {
+      padding: 20px;
+    }
+  
+    .ContactFormSendBtn {
+      width: 100%;
+    }
+  }
+  

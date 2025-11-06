@@ -1,0 +1,75 @@
+.sliderWrapper {
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    width: 100%;
+    padding: 50px 0;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    background-color: #EAF0F5;
+  }
+  
+  .slider {
+    display: flex;
+    gap: 25px;
+    padding: 10px;
+    
+  }
+  
+  .slide {
+    background-color: white;
+    flex: 0 0 calc(20% - 20px); /* Default: 5 slides */
+    height: 100px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .slide:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+  }
+  
+  .slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    border-radius: 10px;
+  }
+  
+  /* ========== RESPONSIVE BREAKPOINTS ========== */
+  
+  /* Tablet landscape: 4 images */
+  @media (max-width: 1024px) {
+    .slide {
+        scrollbar-width: none;
+      flex: 0 0 calc(25% - 18.75px); /* 4 slides, adjust for gap */
+    }
+  }
+  
+  /* Tablet portrait: 3 images */
+  @media (max-width: 768px) {
+    .slide {
+      flex: 0 0 calc(33.33% - 16.66px); /* 3 slides */
+    }
+  }
+  
+  /* Mobile: 2 images */
+  @media (max-width: 600px) {
+    .slide {
+      flex: 0 0 calc(50% - 12.5px); /* 2 slides */
+    }
+  }
+  
+  /* Small mobile: 1 image */
+  @media (max-width: 400px) {
+    .sliderWrapper{
+        padding: 30px 0px;
+    }
+    .slide {
+      flex: 0 0 100%; /* 1 slide */
+    }
+  }
+  

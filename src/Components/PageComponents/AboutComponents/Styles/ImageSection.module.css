@@ -1,0 +1,68 @@
+* {
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.ecosystem {
+  position: relative;
+  background-image: linear-gradient(
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.7)
+    ),
+    url("https://i.ibb.co/XxwsF927/563329507ae5ed25ec77fc7598ea164af27f3cb8-1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 60vh;
+  width: 100%;
+  color: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.visionariHeading {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 100%;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.p1 {
+  color: white;
+  font-size: clamp(1.5rem, 5vw, 3rem); /* fluid font-size */
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Tablets (portrait and landscape) */
+@media (min-width: 576px) and (max-width: 998px) {
+  .ecosystem {
+    height: 50vh;
+  }
+
+  .visionariHeading {
+    top: 45%;
+  }
+}
+
+/* Small Devices (Mobile) */
+@media (max-width: 575px) {
+  .ecosystem {
+    height: 40vh;
+    background-size: cover;
+  }
+
+  .visionariHeading {
+    top: 40%;
+  }
+
+  .p1 {
+    font-size: clamp(1.25rem, 6vw, 1.75rem);
+  }
+}

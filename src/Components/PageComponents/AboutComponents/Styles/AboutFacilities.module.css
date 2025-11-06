@@ -1,0 +1,163 @@
+.facilitiesSection {
+    overflow: hidden;
+    padding: 60px 20px;
+    background-color: #EAF0F5;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  
+  .buttonWrapper {
+    margin-top: 40px;
+    text-align: center;
+  }
+  
+  .allFacilitiesBtn {
+    display: inline-block;
+    background: #004583;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: background 0.3s ease;
+  }
+  
+  .allFacilitiesBtn:hover {
+    background: #0066aa;
+  }
+  
+  .title {
+    font-size: 36px;
+    font-weight: 800;
+    color: #003b6f;
+    margin-bottom: 10px;
+  }
+  
+  .subtitle {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 40px;
+    padding: 0 10px;
+  }
+  
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+  }
+  
+  .card {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  }
+  
+  .imageWrapper {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+  }
+  
+  .image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+  
+  .card:hover .image {
+    transform: scale(1.05);
+  }
+  
+  .cardContent {
+    padding: 20px;
+    text-align: left;
+  }
+  
+  .cardTitle {
+    font-size: 20px;
+    font-weight: 700;
+    color: #004583;
+    margin-bottom: 10px;
+  }
+  
+  .cardDesc {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+  }
+  
+  /* Tablet */
+  @media (max-width: 768px) {
+    .title {
+      font-size: 30px;
+    }
+  
+    .subtitle {
+      font-size: 17px;
+      margin-bottom: 30px;
+    }
+  
+    .cardTitle {
+      font-size: 18px;
+    }
+  
+    .cardDesc {
+      font-size: 15px;
+    }
+  
+    .imageWrapper {
+      height: 180px;
+    }
+  
+    .allFacilitiesBtn {
+      padding: 10px 25px;
+      font-size: 15px;
+    }
+  }
+  
+  /* Mobile */
+  @media (max-width: 480px) {
+    .facilitiesSection{
+        padding-top: 0px;
+    }
+    .title {
+      font-size: 26px;
+    }
+  
+    .subtitle {
+      font-size: 15px;
+    }
+  
+    .cardTitle {
+      font-size: 16px;
+    }
+  
+    .cardDesc {
+      font-size: 14px;
+    }
+  
+    .imageWrapper {
+      height: 160px;
+    }
+  
+    .allFacilitiesBtn {
+      padding: 10px 20px;
+      font-size: 14px;
+    }
+  }
+  

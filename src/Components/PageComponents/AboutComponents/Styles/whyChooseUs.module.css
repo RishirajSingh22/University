@@ -1,0 +1,73 @@
+.whyChooseUs {
+    background: #EAF0F5;
+    padding: 60px 20px;
+    font-family: 'Varela', sans-serif;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+  }
+  
+  @media(min-width:480px)and (max-width:768px){
+    .image {
+  
+    height: 300px;
+      }
+  }
+  @media (min-width: 768px) {
+    .container {
+      flex-direction: row;
+      align-items: flex-start;
+    }
+  }
+  
+  .imageSection {
+    flex: 1;
+    text-align: center;
+  }
+  
+  .image {
+  
+    max-width: 100%;
+    border-radius: 16px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  .contentSection {
+    flex: 2;
+  }
+  
+  .contentSection h2 {
+    font-size: 32px;
+    color: #004583;
+    margin-bottom: 20px;
+  }
+  
+  .subtitle {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #333;
+  }
+  
+  .features {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: 16px;
+  }
+  
+  .features li {
+    font-size: 16px;
+    color: #444;
+    background: #ffffff;
+    padding: 15px 20px;
+    border-left: 4px solid #004583;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  }
+  

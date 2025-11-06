@@ -1,0 +1,163 @@
+.container {
+background-color: #EAF0F5;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.heading {
+  font-weight: bold;
+  font-size: 2rem;
+  color: #004583;
+  margin-bottom: 20px;
+}
+
+.cardContainer {
+  display: flex;
+  justify-content: center;
+  
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  border-radius: 8px;
+ display: flex;
+ gap: 20px;
+ flex-direction: column;
+ justify-content: space-between;
+  width: 45%; 
+  box-sizing: border-box;
+  margin-bottom: 20px; 
+}
+.card2 {
+  border-radius: 8px;
+  padding: 0px 20px;
+  width: 45%;
+  box-sizing: border-box;
+  margin-bottom: 20px; 
+  margin-top: 40px;
+}
+
+
+.innerCardContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+ 
+}
+.card1{
+  margin-top: -82px;
+}
+.innerCard {
+  display: flex;
+  align-items: center; 
+  gap: 20px;
+ padding-top:111px;
+}
+.courseName{
+  margin:5px 0px !important;
+  text-align: start;
+  color: #004583;
+}
+.ProName{
+  color: #004583 !important;
+}
+.imageContainer {
+ min-width:235px; 
+  height: 190px; 
+  overflow: hidden;
+  border-radius: 8px; 
+}
+.imageContainer img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+}
+
+.innerCard p {
+  color: #555;
+  flex-grow: 1; 
+text-align: start;
+
+}
+.innerCard h1{
+  padding: 10px;
+  font-size: 70px;
+  font-weight: 400;
+  color: #004583;
+}
+
+
+@media (max-width: 900px) {
+  .card1{
+    margin-top: 0px;
+  }
+  .cardContainer {
+    flex-direction: column;
+    gap: 10px;
+  }
+.ProName{
+  margin: 0px 5px;
+  padding-top: 0px !important;
+}
+.card{
+  padding: 0px 20px;
+}
+  .card,
+  .card2 {
+    width: 100%;
+  
+  }
+
+  .innerCard {
+    flex-direction: column; 
+    align-items: center;
+    text-align: center;
+  }
+
+  .imageContainer {
+    width: 100%; 
+    height: auto; 
+  }
+
+  .imageContainer img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+
+  .innerCard p {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+
+  .innerCard h1 {
+    font-size: 36px;
+    margin: 0;
+    padding: 0 0 0px 0;
+  }
+  .courseName{
+    padding: 0 0 0px 24px;
+  }
+}
+
+
+@media (max-width: 480px) {
+ 
+  .innerCard{
+      padding:0px ;
+  }
+  .imageContainer {
+    width: 295px; 
+    height:226px;
+  }
+
+  .innerCard p {
+    font-size: 15px; 
+  }
+
+  .card2 {
+      
+      margin-top: 10px;
+    }
+}
